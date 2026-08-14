@@ -1,16 +1,15 @@
-# Gradle build outputs
-**/build/
-**/.gradle/
-
-# Android Studio / IntelliJ / VS Code
-.idea/
-.vscode/
 *.iml
-
-# Local configuration & secrets
-**/local.properties
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
 .DS_Store
-Thumbs.db
-
-# Archives & temporary files
-*.zip
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties

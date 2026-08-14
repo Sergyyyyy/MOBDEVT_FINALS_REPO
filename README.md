@@ -1,2 +1,2 @@
-# MOBDEVT_FINALS_REPO
-Initial description for this project
+# MobDev_FinalsLogIn
+Activation Screen
